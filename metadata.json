@@ -1,0 +1,6 @@
+{
+  "name": "ToolBox - All-in-One Online Tools Platform",
+  "description": "Powerful online tools to edit images, convert documents, and manage files. Simple, fast, and free to use.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
